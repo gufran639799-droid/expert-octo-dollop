@@ -1,0 +1,6 @@
+{
+  "appId": "in.indianupvc.billing",
+  "appName": "IUG Billing",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
